@@ -1,6 +1,5 @@
 package Bintroducaometodos.javacore.domain;
 
-import org.w3c.dom.ls.LSOutput;
 
 public class Calculadora {
 
@@ -47,4 +46,21 @@ public class Calculadora {
         System.out.println("Numero 1: " + numero1);
         System.out.println("Numero 2: " + numero2);
     }
+
+    public void arraySoma(int[] numeros) {
+        int somar = 0;
+        for (int num : numeros){
+            somar += num;
+        }
+        System.out.println(somar);
+    }
+
+    public void  arrayVarargs (int... numeros){
+        int somar = 0;
+        for (int num : numeros){
+            somar += num;
+        }
+        System.out.println(somar);
+    }
+
 }
