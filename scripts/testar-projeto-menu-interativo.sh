@@ -5,7 +5,7 @@ ROOT_DIR="$(cd "$(dirname "$0")/.." && pwd)"
 BUILD_DIR="$(mktemp -d)"
 trap 'rm -rf "$BUILD_DIR"' EXIT
 
-SOURCE="$ROOT_DIR/Projetos/MenuInterativo/MenuInterativo.java"
+SOURCE="$ROOT_DIR/07-Projetos/MenuInterativo/MenuInterativo.java"
 
 javac -encoding UTF-8 -d "$BUILD_DIR" "$SOURCE"
 
@@ -19,7 +19,7 @@ testar() {
 
     TOTAL=$((TOTAL + 1))
     local saida
-    saida=$(printf '%b' "$entrada" | java -cp "$BUILD_DIR" MenuInterativo)
+    saida=$(printf '%b' "$entrada" | java -cp "$BUILD_DIR" MenuInterativo.MenuInterativo)
 
     if grep -Fq -- "$esperado" <<< "$saida"; then
         echo "APROVADO: $nome"
