@@ -2,13 +2,13 @@ package POO.test;
 
 import POO.domain.Funcionario;
 
-public class FuncionarioTest {
+public class FuncionarioTest01 {
     public static void main(String[] args) {
 
         Funcionario funcionario01 = new Funcionario();
 
-        funcionario01.nome = "Bruce";
-        funcionario01.idade = 20;
+        funcionario01.setNome("Bruce");
+        funcionario01.setIdade(35);
 
         double media = funcionario01.mediaSalario(2000, 5000, 10000);
 
